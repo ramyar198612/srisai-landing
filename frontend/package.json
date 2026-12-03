@@ -1,0 +1,21 @@
+{
+  "name": "srisai-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@rollup/wasm-node": "4.69.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "rollup": "npm:@rollup/wasm-node@^4.69.3",
+    "vite": "5.4.21"
+  }
+}
